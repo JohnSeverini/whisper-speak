@@ -37,8 +37,9 @@ Right-click the tray icon and select **Settings** to customize. Settings are org
 
 ![Appearance settings](screenshots/Appearance.png)
 
-- **Indicator dot:** position (any corner or drag to a custom location), size, and colors for each state (ready, recording, transcribing, loading)
-- **Colors:** click to set the colors for the dot and tray icons. Both the indicator dot and the tray icon update to match your chosen colors
+- **Indicator Dot Position:** position the dot in any corner or drag to a custom location
+- **Indicator Dot Size:** scale the dot up or down in size
+- **Colors:** click to set the colors for the indicator dot and tray icons. Both update to match your chosen colors
 
 ### Audio
 
@@ -53,9 +54,9 @@ All settings are saved automatically and persist between sessions. Changes previ
 
 ## Indicators
 
-**System tray icon** — a small "W" circle near your clock. Right-click for options and a quick summary of your current settings.
+**System tray icon:** a small "W" circle near your clock. Right-click for options and a quick summary of your current settings.
 
-**Screen dot** — a small colored dot on your screen:
+**Screen dot:** a small colored dot on your screen:
 
 | Color  | Meaning       |
 | ------ | ------------- |
@@ -76,9 +77,9 @@ After uninstalling, you can delete the folder.
 
 ## Troubleshooting
 
-- **Setup fails at download** — Check your internet. PyTorch is ~2 GB and needs a stable connection.
-- **F8 doesn't respond** — The model is still loading (dot/icon will be yellow). Wait 15–30 seconds on first launch.
-- **No audio** — Make sure your microphone is selected correctly in Settings, or check Windows Sound Settings.
+- **Setup fails at download:** check your internet. PyTorch is ~2 GB and needs a stable connection.
+- **F8 doesn't respond:** the model is still loading (dot/icon will be yellow). Wait 15–30 seconds on first launch.
+- **No audio:** make sure your microphone is selected correctly in Settings, or check Windows Sound Settings.
 
 ## Requirements
 
