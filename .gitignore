@@ -1,0 +1,33 @@
+# Built artifacts
+Whisper Speak.exe
+rcedit-x64.exe
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Dev tools
+make_icon.py
+
+# User settings
+settings.json
+
+# Runtime
+.lock
+
+# Claude
+.claude/
+CLAUDE.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
