@@ -1,4 +1,4 @@
-"""Whisper Speak — uninstall helper. Removes packages, shortcuts, and cached models."""
+"""Whisper Speak — uninstall helper. Removes shortcuts, launcher, and cached models."""
 
 import subprocess
 import os
@@ -10,7 +10,7 @@ def step(n, total, msg):
 
 
 def main():
-    total = 5
+    total = 4
 
     print("This will remove Whisper Speak from your computer.")
     print()
@@ -18,9 +18,8 @@ def main():
     print("  - Remove Start Menu shortcut")
     print("  - Remove launcher executable")
     print("  - Delete cached AI models")
-    print("  - Uninstall Python packages it installed")
     print()
-    print("It will NOT remove Python itself.")
+    print("It will NOT remove Python or Python packages.")
     print()
     choice = input("Continue? (y/n): ").strip().lower()
     if choice != "y":
@@ -78,21 +77,36 @@ def main():
     else:
         print("     No cache found.")
 
-    # ── Step 5: Uninstall pip packages ────────────────────────────────────
-    step(5, total, "Uninstalling Python packages...")
-    subprocess.run(
-        ["pip", "uninstall", "-y",
-         "openai-whisper", "torch", "numpy", "sounddevice",
-         "keyboard", "pyperclip", "Pillow", "pystray"],
-        capture_output=True
-    )
-    print("     Done.")
-
     print()
     print("============================================")
     print("  Uninstall complete.")
     print()
     print("  You can now delete this folder.")
+    print()
+
+    # Offer optional package removal
+    print("  Would you also like to remove the Python")
+    print("  packages installed by Whisper Speak?")
+    print("  (Only do this if no other programs use them)")
+    print()
+    pkg_choice = input("  Remove packages? (y/n): ").strip().lower()
+    if pkg_choice == "y":
+        print()
+        print("  Removing packages...")
+        subprocess.run(
+            ["pip", "uninstall", "-y",
+             "openai-whisper", "torch", "numpy", "sounddevice",
+             "keyboard", "pyperclip", "Pillow", "pystray"],
+            capture_output=True
+        )
+        print("  Done.")
+    else:
+        print()
+        print("  Packages were kept. To remove them later,")
+        print("  run: pip uninstall openai-whisper torch")
+        print("       numpy sounddevice keyboard pyperclip")
+        print("       Pillow pystray")
+
     print()
     print("  Python was left installed in case other")
     print("  programs use it. To remove Python, use")
