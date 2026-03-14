@@ -1,11 +1,6 @@
 @echo off
 cd /d "%~dp0"
 
-echo ============================================
-echo   Whisper Speak — Setup
-echo ============================================
-echo.
-
 :: Check for Python
 python --version >nul 2>&1
 if not errorlevel 1 goto :has_python
@@ -25,5 +20,4 @@ del "%TEMP%\python-installer.exe" >nul 2>&1
 set "PATH=C:\Program Files\Python311;C:\Program Files\Python311\Scripts;%PATH%"
 
 :has_python
-python "%~dp0setup_helper.py"
-pause
+start "" pythonw "%~dp0setup_helper.py"

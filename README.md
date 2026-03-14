@@ -7,9 +7,10 @@ I was annoyed that there wasn't a simple and straightforward speech-to-text wrap
 ## Setup
 
 1. Download and unzip
-2. Double-click **setup.bat**
+2. Double-click **install.bat**
 3. Click **Yes** if Windows asks for permission
-4. Wait for it to finish (may take 5–10 min the first time, as it installs Python packages and downloads ~2 GB)
+4. Choose an initial Whisper model to download and install
+5. Wait for it to finish (may take a few minutes the first time, as it installs Python packages and downloads ~2 GB)
 
 Whisper Speak should launch automatically when setup finishes. You can find it in the Start Menu by searching "Whisper Speak."
 
@@ -69,7 +70,7 @@ Toggle the dot from the tray icon's right-click menu.
 
 ## Uninstall
 
-Double-click **uninstall.bat**. It removes the Start Menu shortcut, cached models, launcher executable, and Python packages. It does not remove Python itself.
+Double-click **uninstall.bat**. It removes the Start Menu shortcut and launcher executable, then optionally asks if you'd like to also delete cached AI models and Python packages (in case other programs use them).
 
 Whisper models are stored in `%USERPROFILE%\.cache\whisper\` (typically `C:\Users\<you>\.cache\whisper\`). You can also delete individual models from the Settings menu.
 
